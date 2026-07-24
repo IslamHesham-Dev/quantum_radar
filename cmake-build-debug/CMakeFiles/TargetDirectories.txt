@@ -1,0 +1,3 @@
+D:/My Folder/Personal/Internships/fawry/quantum_radar/cmake-build-debug/CMakeFiles/quantum_radar.dir
+D:/My Folder/Personal/Internships/fawry/quantum_radar/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/My Folder/Personal/Internships/fawry/quantum_radar/cmake-build-debug/CMakeFiles/rebuild_cache.dir
